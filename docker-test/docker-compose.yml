@@ -1,0 +1,11 @@
+services:
+  apache:
+    image: httpd:2.4-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html:/usr/local/apache2/htdocs:ro
+  mariadb:
+    image: mariadb:11
+    environment:
+      MARIADB_ROOT_PASSWORD: test-only-password

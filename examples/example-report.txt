@@ -1,0 +1,52 @@
+===================================
+LINUX SERVER HEALTH CHECK
+===================================
+Generated: 2026-08-16 10:00:00 UTC
+
+SYSTEM
+--------------------------------
+OS: Raspberry Pi OS
+Architecture: aarch64
+Hostname: [REDACTED]
+
+CPU
+--------------------------------
+Cores: 4
+Load average (1m): 0.42
+[OK] CPU load: 0.42 across 4 core(s)
+
+MEMORY
+--------------------------------
+Usage: 36%
+[OK] RAM usage: 36%
+
+DISK
+--------------------------------
+/: 27%
+[OK] Disk /: 27%
+
+INODES
+--------------------------------
+/: 4%
+[OK] Inodes /: 4%
+
+APACHE
+--------------------------------
+Installed: YES
+Status: RUNNING
+
+DOCKER (OPTIONAL)
+--------------------------------
+Not installed.
+[INFO] Docker not installed
+
+===================================
+SERVER HEALTH SUMMARY
+===================================
+OK:       8
+INFO:     3
+WARNING:  0
+CRITICAL: 0
+SKIPPED:  0
+
+Overall status: HEALTHY
